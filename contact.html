@@ -1,0 +1,651 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Study MBBS In Russia</title>
+
+    <meta name="description" content="Contact us for direct MBBS admission guidance in Russia. Get free counselling, university details, visa support, hostel assistance, and transparent fee guidance.">
+
+    <meta name="keywords" content="Contact MBBS Russia, MBBS abroad admission, Russia MBBS consultancy, study MBBS in Russia">
+
+    <meta name="author" content="RussiaMBBS">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f4f7fb;
+            color: #0f172a;
+            overflow-x: hidden;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .navbar {
+            background: rgba(255,255,255,0.96);
+            backdrop-filter: blur(12px);
+            padding: 14px 0;
+            border-bottom: 1px solid rgba(37,99,235,0.08);
+            box-shadow: 0 2px 18px rgba(0,0,0,0.05);
+        }
+
+        .navbar-brand {
+            font-size: 30px;
+            font-weight: 700;
+            color: #0f172a !important;
+        }
+
+        .navbar-brand span {
+            color: #1d4ed8;
+        }
+
+        .nav-link {
+            color: #334155 !important;
+            font-weight: 500;
+            margin: 0 8px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #1d4ed8 !important;
+            transform: translateY(-2px);
+        }
+
+        .btn-main {
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            border: none;
+            transition: all 0.35s ease;
+            display: inline-block;
+        }
+
+        .btn-main:hover {
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 18px 30px rgba(37,99,235,0.25);
+        }
+
+        .hero {
+            padding: 150px 0 100px;
+            background:
+                linear-gradient(rgba(5,15,40,0.84), rgba(10,25,60,0.9)),
+                url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 760px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.9;
+            color: #dbeafe;
+        }
+
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 14px;
+        }
+
+        .section-title p {
+            color: #64748b;
+            line-height: 1.8;
+            max-width: 700px;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            height: 100%;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+            transition: all 0.35s ease;
+            text-align: center;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .contact-card i {
+            font-size: 44px;
+            color: #1d4ed8;
+            margin-bottom: 20px;
+        }
+
+        .contact-card h4 {
+            font-size: 26px;
+            margin-bottom: 14px;
+            font-weight: 600;
+        }
+
+        .contact-card p,
+        .contact-card a {
+            color: #64748b;
+            text-decoration: none;
+            line-height: 1.8;
+        }
+
+        .form-box {
+            background: white;
+            padding: 45px;
+            border-radius: 30px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+        }
+
+        .form-control,
+        .form-select {
+            height: 58px;
+            border-radius: 14px;
+            border: 1px solid #dbeafe;
+            margin-bottom: 20px;
+            padding-left: 18px;
+        }
+
+        textarea.form-control {
+            height: 150px;
+            padding-top: 16px;
+            resize: none;
+        }
+
+        .map-box {
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+        }
+
+        .faq-card {
+            background: white;
+            padding: 35px;
+            border-radius: 26px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+            height: 100%;
+            transition: all 0.35s ease;
+        }
+
+        .faq-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .faq-card h5 {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .faq-card p {
+            color: #64748b;
+            line-height: 1.8;
+        }
+
+        .cta {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #020617, #0f172a, #1e3a8a);
+            color: white;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 50px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .footer {
+            background: linear-gradient(135deg, #020617, #0f172a);
+            color: white;
+            padding: 70px 0 20px;
+        }
+
+        .footer h5 {
+            margin-bottom: 24px;
+        }
+
+        .footer a {
+            display: block;
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-bottom: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .footer a:hover {
+            color: white;
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 40px;
+            padding-top: 20px;
+            text-align: center;
+            color: #94a3b8;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            width: 62px;
+            height: 62px;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            right: 24px;
+            bottom: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            z-index: 999;
+            text-decoration: none;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+        }
+
+        @media(max-width: 992px) {
+
+            .hero h1 {
+                font-size: 44px;
+            }
+
+            .section-title h2 {
+                font-size: 34px;
+            }
+        }
+
+        @media(max-width: 768px) {
+
+            .hero {
+                padding: 130px 0 80px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .section-title h2 {
+                font-size: 28px;
+            }
+
+            .cta h2 {
+                font-size: 34px;
+            }
+
+            .btn-main {
+                width: 100%;
+                text-align: center;
+            }
+
+            .form-box,
+            .contact-card,
+            .faq-card {
+                padding: 30px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                Russia<span>MBBS</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="universities.html">Universities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admission-process.html">Admission</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+
+                <a href="contact.html" class="btn-main">Free Counselling</a>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+
+            <h1 data-aos="fade-up">
+                Contact Us
+            </h1>
+
+            <p data-aos="fade-up" data-aos-delay="200">
+                Connect with our admission experts for direct MBBS admission guidance in Russia. Get complete support for counselling, university selection, visa process, and hostel assistance.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="section">
+        <div class="container">
+
+            <div class="section-title text-center">
+                <h2>Get In Touch</h2>
+                <p class="mx-auto">
+                    Reach out to our team anytime for admission support and counselling.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="contact-card">
+                        <i class="bi bi-telephone-fill"></i>
+                        <h4>Call Us</h4>
+                        <p>+91 9876543210</p>
+                        <p>+91 9876543211</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-card">
+                        <i class="bi bi-envelope-fill"></i>
+                        <h4>Email Us</h4>
+                        <p>info@russiambbs.com</p>
+                        <p>support@russiambbs.com</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-card">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <h4>Office Address</h4>
+                        <p>India Student Support Office</p>
+                        <p>Moscow & India Coordination Team</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="section pt-0">
+        <div class="container">
+
+            <div class="row g-5 align-items-center">
+
+                <div class="col-lg-7" data-aos="fade-right">
+
+                    <div class="form-box">
+
+                        <div class="section-title mb-4">
+                            <h2>Send Us Message</h2>
+                            <p>
+                                Fill the form and our team will contact you shortly.
+                            </p>
+                        </div>
+
+                        <form>
+
+                            <div class="row">
+
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Full Name">
+                                </div>
+
+                                <div class="col-md-6">
+                                    <input type="tel" class="form-control" placeholder="Phone Number">
+                                </div>
+
+                            </div>
+
+                            <input type="email" class="form-control" placeholder="Email Address">
+
+                            <select class="form-select">
+                                <option>Select Course</option>
+                                <option>MBBS</option>
+                                <option>Medical Preparation</option>
+                                <option>Visa Support</option>
+                            </select>
+
+                            <textarea class="form-control" placeholder="Write Your Message"></textarea>
+
+                            <button class="btn-main border-0 mt-3">
+                                Submit Inquiry
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-5" data-aos="fade-left">
+
+                    <div class="map-box">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224346.48168393545!2d77.06889926748668!3d28.52728034529557!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1d8c8d2f7b0f%3A0x7f4d9e3f6f1f5f0!2sNew%20Delhi!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin"
+                            width="100%"
+                            height="550"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy">
+                        </iframe>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section pt-0">
+        <div class="container">
+
+            <div class="section-title text-center">
+                <h2>Frequently Asked Questions</h2>
+                <p class="mx-auto">
+                    Common questions asked by students interested in MBBS in Russia.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="faq-card">
+                        <h5>Is NEET mandatory?</h5>
+                        <p>
+                            Yes, NEET qualification is mandatory for Indian students pursuing MBBS abroad.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-card">
+                        <h5>Are Russian universities NMC approved?</h5>
+                        <p>
+                            We guide students only for NMC approved medical universities in Russia.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-card">
+                        <h5>Do you provide hostel support?</h5>
+                        <p>
+                            Yes, we provide complete hostel guidance and student support services.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+
+            <h2 data-aos="fade-up">
+                Start Your MBBS Journey Today
+            </h2>
+
+            <p class="mb-5 fs-5 text-light-emphasis" data-aos="fade-up" data-aos-delay="200">
+                Get direct admission guidance and free counselling from our experts.
+            </p>
+
+            <a href="#" class="btn btn-light btn-lg px-5 py-3 rounded-pill fw-semibold">
+                Apply Now
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="row g-5">
+
+                <div class="col-lg-4">
+                    <h3 class="mb-4">RussiaMBBS</h3>
+
+                    <p class="text-light-emphasis">
+                        Helping Indian students get direct MBBS admission in Russia with transparency and trust.
+                    </p>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h5>Quick Links</h5>
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Universities</a>
+                    <a href="#">Contact</a>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5>Top Universities</h5>
+                    <a href="#">Kazan Federal</a>
+                    <a href="#">Crimea Federal</a>
+                    <a href="#">Bashkir State</a>
+                    <a href="#">Kursk State</a>
+                </div>
+
+                <div class="col-lg-3">
+                    <h5>Contact</h5>
+
+                    <p>
+                        <i class="bi bi-telephone-fill"></i>
+                        +91 9876543210
+                    </p>
+
+                    <p>
+                        <i class="bi bi-envelope-fill"></i>
+                        info@russiambbs.com
+                    </p>
+
+                    <p>
+                        <i class="bi bi-geo-alt-fill"></i>
+                        India & Russia Student Support
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="copyright">
+                © 2026 RussiaMBBS. All Rights Reserved.
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+
+        AOS.init({
+            once: true,
+            duration: 1000,
+        });
+
+        window.addEventListener('scroll', function() {
+
+            const navbar = document.querySelector('.navbar');
+
+            if(window.scrollY > 50) {
+                navbar.style.background = '#ffffff';
+            } else {
+                navbar.style.background = 'rgba(255,255,255,0.96)';
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,936 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Study MBBS in Russia | Direct Admission Without Agents</title>
+
+    <meta name="description" content="Study MBBS in Russia with direct university admission support. Transparent fees, NMC approved universities, visa assistance, hostel support, and Indian student guidance.">
+
+    <meta name="keywords" content="MBBS in Russia, Russia MBBS fees, Study MBBS Abroad, Direct MBBS Admission Russia, NMC Approved Universities Russia">
+
+    <meta name="author" content="Russia MBBS Direct">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Study MBBS in Russia">
+    <meta property="og:description" content="Direct admission in Russian medical universities without agents.">
+    <meta property="og:type" content="website">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f4f7fb;
+            color: #1e293b;
+            overflow-x: hidden;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        @keyframes glow {
+            0% {
+                box-shadow: 0 0 0 rgba(37,99,235,0.4);
+            }
+            50% {
+                box-shadow: 0 0 30px rgba(37,99,235,0.35);
+            }
+            100% {
+                box-shadow: 0 0 0 rgba(37,99,235,0.4);
+            }
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .navbar {
+            border-bottom: 1px solid rgba(37,99,235,0.08);
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            padding: 14px 0;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+        }
+
+        .navbar-brand {
+            position: relative;
+            overflow: hidden;
+            font-size: 28px;
+            font-weight: 700;
+            color: #0f172a !important;
+        }
+
+        .navbar-brand span {
+            position: relative;
+            animation: glow 3s infinite;
+            color: #1d4ed8;
+        }
+
+        .nav-link {
+            color: #334155 !important;
+            font-weight: 500;
+            margin: 0 8px;
+            transition: all 0.35s ease;
+        }
+
+        .nav-link:hover {
+            transform: translateY(-2px);
+            color: #2563eb !important;
+        }
+
+        .btn-main {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #0f172a, #1e3a8a, #2563eb);
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.35s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-main:hover {
+            animation: glow 1.5s infinite;
+            background: linear-gradient(135deg, #dc2626, #b91c1c);
+            transform: translateY(-2px);
+            color: white;
+            box-shadow: 0 12px 24px rgba(37,99,235,0.25);
+        }
+
+        .btn-outline-custom {
+            border: 2px solid #2563eb;
+            color: #1d4ed8;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.35s ease;
+        }
+
+        .btn-outline-custom:hover {
+            background: #2563eb;
+            color: white;
+        }
+
+        .hero {
+            padding: 140px 0 100px;
+            background:
+                linear-gradient(rgba(5,15,40,0.82), rgba(10,25,60,0.88)),
+                url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+            color: white;
+            position: relative;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(37,99,235,0.18);
+            padding: 10px 20px;
+            border-radius: 50px;
+            margin-bottom: 24px;
+            font-size: 14px;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero h1 {
+            animation: fadeUp 1s ease forwards;
+            font-size: 60px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 24px;
+        }
+
+        .hero p {
+            animation: fadeUp 1.3s ease forwards;
+            font-size: 18px;
+            color: #e2e8f0;
+            margin-bottom: 36px;
+            line-height: 1.8;
+        }
+
+        .hero-stats {
+            margin-top: 60px;
+        }
+
+        .stat-card {
+            animation: float 4s ease-in-out infinite;
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 24px;
+            text-align: center;
+            backdrop-filter: blur(12px);
+        }
+
+        .stat-card h3 {
+            font-size: 36px;
+            font-weight: 700;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 42px;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 16px;
+        }
+
+        .section-title p {
+            color: #64748b;
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .features {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 36px 28px;
+            border-radius: 24px;
+            transition: all 0.35s ease;
+            height: 100%;
+            border: 1px solid #e2e8f0;
+        }
+
+        .feature-card:hover {
+            border-color: rgba(37,99,235,0.2);
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+
+        .feature-icon i {
+            color: white;
+            font-size: 28px;
+        }
+
+        .feature-card h4 {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 14px;
+        }
+
+        .feature-card p {
+            color: #64748b;
+            line-height: 1.8;
+        }
+
+        .universities {
+            padding: 100px 0;
+            background: #f4f7fb;
+        }
+
+        .university-card {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            transition: all 0.35s ease;
+            height: 100%;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+        }
+
+        .university-card:hover {
+            box-shadow: 0 25px 50px rgba(0,0,0,0.12);
+            transform: translateY(-10px);
+        }
+
+        .university-card img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+        }
+
+        .university-content {
+            padding: 28px;
+        }
+
+        .university-content h4 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 14px;
+        }
+
+        .fees {
+            color: #1d4ed8;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 14px;
+        }
+
+        .tag {
+            border: 1px solid rgba(37,99,235,0.08);
+            background: #eff6ff;
+            color: #1d4ed8;
+            padding: 8px 14px;
+            border-radius: 50px;
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 600;
+            margin: 4px;
+        }
+
+        .process {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .process-card {
+            text-align: center;
+            position: relative;
+            padding: 20px;
+        }
+
+        .process-number {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: 700;
+            margin: auto auto 24px;
+        }
+
+        .testimonial {
+            padding: 100px 0;
+            background: #f4f7fb;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .testimonial-card p {
+            color: #475569;
+            line-height: 1.9;
+        }
+
+        .cta {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: white;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .footer {
+            background: linear-gradient(135deg, #020617, #0f172a);
+            background: #0f172a;
+            color: white;
+            padding: 70px 0 20px;
+        }
+
+        .footer h5 {
+            margin-bottom: 24px;
+            font-weight: 600;
+        }
+
+        .footer a {
+            color: #cbd5e1;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 12px;
+            transition: all 0.35s ease;
+        }
+
+        .footer a:hover {
+            color: white;
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 40px;
+            padding-top: 20px;
+            text-align: center;
+            color: #94a3b8;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 25px;
+            right: 25px;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            z-index: 999;
+            text-decoration: none;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        @media(max-width: 992px) {
+            .hero h1 {
+                font-size: 44px;
+            }
+
+            .section-title h2 {
+                font-size: 34px;
+            }
+        }
+
+        @media(max-width: 768px) {
+            .hero {
+                padding: 120px 0 80px;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .section-title h2 {
+                font-size: 30px;
+            }
+
+            .cta h2 {
+                font-size: 34px;
+            }
+
+            .btn-main,
+            .btn-outline-custom {
+                width: 100%;
+                margin-bottom: 12px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Russia<span>MBBS</span></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#universities">Universities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Why Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#process">Admission</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonial">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+
+                <a href="contact.html" class="btn-main">Apply Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <div class="hero-badge">
+                        Trusted Direct MBBS Admission Guidance
+                    </div>
+
+                    <h1>
+                        Study MBBS In Russia Without Agents Or Hidden Charges
+                    </h1>
+
+                    <p>
+                        Get direct admission support in top NMC approved Russian medical universities with complete visa assistance, hostel support, transparent fees, and guidance from Indian students already studying in Russia.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#contact" class="btn-main">Free Counselling</a>
+                        <a href="#universities" class="btn-outline-custom">Explore Universities</a>
+                    </div>
+
+                    <div class="row hero-stats g-4">
+                        <div class="col-md-4 col-6">
+                            <div class="stat-card">
+                                <h3>15+</h3>
+                                <p>Universities</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 col-6">
+                            <div class="stat-card">
+                                <h3>500+</h3>
+                                <p>Students Guided</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 col-12">
+                            <div class="stat-card">
+                                <h3>100%</h3>
+                                <p>Transparent Fees</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Why Students Choose Us</h2>
+                <p>
+                    We provide transparent and direct MBBS admission support without brokers, fake promises, or hidden fees.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h4>Direct Admission</h4>
+                        <p>
+                            Apply directly to Russian universities without middlemen or commission-based agents.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-cash-stack"></i>
+                        </div>
+                        <h4>Transparent Fees</h4>
+                        <p>
+                            Complete fee breakdown with no hidden charges or fake scholarship scams.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-building"></i>
+                        </div>
+                        <h4>NMC Approved</h4>
+                        <p>
+                            Guidance for top NMC-approved medical universities recognized internationally.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-airplane"></i>
+                        </div>
+                        <h4>Visa Assistance</h4>
+                        <p>
+                            End-to-end support for documentation, invitation letters, and visa processing.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-house-door"></i>
+                        </div>
+                        <h4>Hostel Support</h4>
+                        <p>
+                            Safe hostel accommodation and Indian food guidance for students.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h4>Student Community</h4>
+                        <p>
+                            Connect with Indian students already studying in Russia before admission.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Universities -->
+    <section class="universities" id="universities">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Top Russian Medical Universities</h2>
+                <p>
+                    Explore the most trusted and affordable universities for Indian students.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration="1200">
+                    <div class="university-card">
+                        <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?q=80&w=1200&auto=format&fit=crop" alt="University">
+
+                        <div class="university-content">
+                            <h4>Kazan Federal University</h4>
+
+                            <div class="fees">
+                                ₹3.8 Lakh / Year
+                            </div>
+
+                            <div>
+                                <span class="tag">NMC Approved</span>
+                                <span class="tag">Indian Hostel</span>
+                                <span class="tag">Top Ranking</span>
+                            </div>
+
+                            <p class="mt-3 text-secondary">
+                                One of the oldest and most reputed universities in Russia for MBBS.
+                            </p>
+
+                            <a href="universities.html" class="btn-main mt-3">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration="1200">
+                    <div class="university-card">
+                        <img src="https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=1200&auto=format&fit=crop" alt="University">
+
+                        <div class="university-content">
+                            <h4>Crimea Federal University</h4>
+
+                            <div class="fees">
+                                ₹3.2 Lakh / Year
+                            </div>
+
+                            <div>
+                                <span class="tag">Affordable</span>
+                                <span class="tag">Indian Food</span>
+                                <span class="tag">Modern Campus</span>
+                            </div>
+
+                            <p class="mt-3 text-secondary">
+                                Popular among Indian students for affordable MBBS education.
+                            </p>
+
+                            <a href="universities.html" class="btn-main mt-3">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration="1200">
+                    <div class="university-card">
+                        <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1200&auto=format&fit=crop" alt="University">
+
+                        <div class="university-content">
+                            <h4>Bashkir State Medical University</h4>
+
+                            <div class="fees">
+                                ₹3.5 Lakh / Year
+                            </div>
+
+                            <div>
+                                <span class="tag">High FMGE Rate</span>
+                                <span class="tag">NMC Listed</span>
+                                <span class="tag">Safe City</span>
+                            </div>
+
+                            <p class="mt-3 text-secondary">
+                                Well-known for quality education and Indian student support.
+                            </p>
+
+                            <a href="universities.html" class="btn-main mt-3">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Process -->
+    <section class="process" id="process">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Admission Process</h2>
+                <p>
+                    Simple and transparent admission process for MBBS in Russia.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="process-card">
+                        <div class="process-number">1</div>
+                        <h4>Free Counselling</h4>
+                        <p class="text-secondary">
+                            Discuss your budget and university preferences.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="process-card">
+                        <div class="process-number">2</div>
+                        <h4>University Selection</h4>
+                        <p class="text-secondary">
+                            Choose the best university according to your profile.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="process-card">
+                        <div class="process-number">3</div>
+                        <h4>Documentation</h4>
+                        <p class="text-secondary">
+                            Complete admission letter and visa documentation.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="process-card">
+                        <div class="process-number">4</div>
+                        <h4>Fly To Russia</h4>
+                        <p class="text-secondary">
+                            Start your MBBS journey with complete support.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonial" id="testimonial">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Student Testimonials</h2>
+                <p>
+                    Real experiences from Indian students studying in Russia.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-6" data-aos="flip-left" data-aos-duration="1000">
+                    <div class="testimonial-card">
+                        <p>
+                            “The entire admission process was transparent and smooth. I got direct university admission without paying huge agent commissions.”
+                        </p>
+
+                        <h5 class="mt-4 mb-0">Rahul Kumar</h5>
+                        <small class="text-secondary">MBBS Student - Kazan Federal University</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="flip-left" data-aos-duration="1000">
+                    <div class="testimonial-card">
+                        <p>
+                            “They helped me from counselling to hostel support in Russia. Everything was genuine and properly guided.”
+                        </p>
+
+                        <h5 class="mt-4 mb-0">Priya Sharma</h5>
+                        <small class="text-secondary">MBBS Student - Crimea Federal University</small>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <h2>Start Your MBBS Journey Today</h2>
+
+            <p class="mb-5 fs-5">
+                Get free counselling and direct admission support for top Russian medical universities.
+            </p>
+
+            <a href="contact.html" class="btn btn-light btn-lg px-5 py-3 rounded-pill fw-semibold">
+                Apply Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+
+            <div class="row g-5">
+
+                <div class="col-lg-4">
+                    <h3 class="mb-4">RussiaMBBS</h3>
+
+                    <p class="text-light-emphasis">
+                        Helping Indian students get direct MBBS admission in Russia without brokers or hidden charges.
+                    </p>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h5>Quick Links</h5>
+                    <a href="#">Home</a>
+                    <a href="#">Universities</a>
+                    <a href="#">Admission</a>
+                    <a href="#">Contact</a>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5>Top Universities</h5>
+                    <a href="#">Kazan Federal</a>
+                    <a href="#">Crimea Federal</a>
+                    <a href="#">Bashkir State</a>
+                    <a href="#">Kursk State</a>
+                </div>
+
+                <div class="col-lg-3">
+                    <h5>Contact Info</h5>
+
+                    <p>
+                        <i class="bi bi-telephone-fill"></i>
+                        +91 9876543210
+                    </p>
+
+                    <p>
+                        <i class="bi bi-envelope-fill"></i>
+                        info@russiambbs.com
+                    </p>
+
+                    <p>
+                        <i class="bi bi-geo-alt-fill"></i>
+                        India & Russia Student Support
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="copyright">
+                © 2026 RussiaMBBS. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+
+        AOS.init({
+            once: true,
+            duration: 1000,
+        });
+
+        // Navbar Background on Scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+
+            if(window.scrollY > 50) {
+                navbar.style.background = '#ffffff';
+            } else {
+                navbar.style.background = 'rgba(255,255,255,0.95)';
+            }
+        });
+
+    </script>
+
+</body>
+</html>
